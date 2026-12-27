@@ -300,42 +300,32 @@
 
 
 
+  
+  
+  
+
+  
+
+  
 
 
-  <div id="gitalk-container" style="padding: 0px 30px 0px 30px;"></div> 
-
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/gitalk@1/dist/gitalk.css">
-<script src="https://cdn.jsdelivr.net/npm/gitalk@1/dist/gitalk.min.js"></script>
-<script type="text/javascript">
-
-if(true){
-  var gitalk = new Gitalk({
-    clientID: '',
-    clientSecret: '',
-    repo: 'blog-comments',
-    owner: 'skipso',
-    admin: ['skipso'],
-    id: 'Sun Dec 27 2026 10:26:01 GMT+0800',
-    distractionFreeMode: 'true'
+  
+  
+  <div id="gitment-ctn"></div> 
+<link rel="stylesheet" href="//imsun.github.io/gitment/style/default.css">
+<script src="//imsun.github.io/gitment/dist/gitment.browser.js"></script>
+<script>
+var gitment = new Gitment({
+  id: "https://skipso.github.io/2026/12/27/hello-world/",
+  owner: 'skipso',
+  repo: 'skipso.github.io',
+  oauth: {
+    client_id: 'Ov23liVAIiQ5RrjGta6J',
+    client_secret: '0a60ef7b083e9d50284c3838bcd8995412ce0fd9',
+  },
 })
-gitalk.render('gitalk-container') 
-}
+gitment.render('gitment-ctn')
 </script>
-
-
-
-
-  
-  
-  
-
-  
-
-  
-
-
-
-
   
 
 
