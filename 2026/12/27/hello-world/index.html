@@ -37,6 +37,11 @@
 
   
 
+  
+    <link rel="stylesheet" href="/lib/gitalk/gitalk.css">
+    <script src="/lib/gitalk/gitalk.min.js"></script>
+    <script src="/lib/gitalk/md5.min.js"></script>
+  
 <meta name="generator" content="Hexo 8.1.2"></head>
 
 <body>
@@ -310,26 +315,22 @@
 
 
   
-  <div id="gitalk-container" style="padding: 0px 30px 0px 30px;"></div> 
+<div class="gitalk">
+  <div id="gitalk-container"></div>
+  <script type="text/javascript">
+    const gitalk = new Gitalk({
+        clientID: 'Ov23liVAIiQ5RrjGta6J',
+        clientSecret: '0a60ef7b083e9d50284c3838bcd8995412ce0fd9',
+        repo: 'skipso.github.io',
+        owner: 'skipso',
+        admin: ['skipso'],
+        id: md5(location.pathname),      // Ensure uniqueness and length less than 50
+        distractionFreeMode: false  // Facebook-like distraction free mode
+    })
 
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/gitalk@1/dist/gitalk.css">
-<script src="https://cdn.jsdelivr.net/npm/gitalk@1/dist/gitalk.min.js"></script>
-<script type="text/javascript">
-
-if(true){
-  var gitalk = new Gitalk({
-    clientID: '',
-    clientSecret: '',
-    repo: 'blog-comments',
-    owner: 'ooskip@163.com',
-    admin: ['[&#39;skipso&#39;]'],
-    id: 'Sun Dec 27 2026 10:26:01 GMT+0800',
-    distractionFreeMode: 'true'
-})
-gitalk.render('gitalk-container') 
-}
-</script>
-  
+    gitalk.render('gitalk-container')
+  </script>
+</div>
 
   
   
