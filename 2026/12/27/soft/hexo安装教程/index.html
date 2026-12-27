@@ -8,18 +8,20 @@
   <link rel="dns-prefetch" href="https://skipso.github.io">
   <title>hexo安装教程 | 云间叙白</title>
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-  <meta name="description" content="搭建步骤">
+  <meta name="description" content="搭建步骤1.首先安装 node和npm git 这些软件 以及注册github2.安装hexo12npm i hexo-cli -g  安装Hexohexo init blog   建立一个项目 3.连接Github与本地123456789101112131415161718git config --global user.name &quot;godweiyang&quot;git config">
 <meta property="og:type" content="article">
 <meta property="og:title" content="hexo安装教程">
 <meta property="og:url" content="https://skipso.github.io/2026/12/27/soft/hexo%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B/index.html">
 <meta property="og:site_name" content="云间叙白">
-<meta property="og:description" content="搭建步骤">
+<meta property="og:description" content="搭建步骤1.首先安装 node和npm git 这些软件 以及注册github2.安装hexo12npm i hexo-cli -g  安装Hexohexo init blog   建立一个项目 3.连接Github与本地123456789101112131415161718git config --global user.name &quot;godweiyang&quot;git config">
 <meta property="og:locale">
+<meta property="og:image" content="https://estaaa.github.io/img/blog/4.png">
 <meta property="article:published_time" content="2026-12-27T10:25:10.000Z">
-<meta property="article:modified_time" content="2026-12-27T10:59:30.502Z">
+<meta property="article:modified_time" content="2026-12-27T11:24:13.906Z">
 <meta property="article:author" content="HaiLun">
 <meta property="article:tag" content="随手笔记 记录实用工具">
 <meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://estaaa.github.io/img/blog/4.png">
   
     <link rel="alternative" href="/atom.xml" title="云间叙白" type="application/atom+xml">
   
@@ -66,7 +68,7 @@
 	        
 				<li><a href="/categories/soft">实用软件</a></li>
 	        
-				<li><a href="/categories/pc">电脑常识</a></li>
+				<li><a href="/categories/pc">常识</a></li>
 	        
 				<li><a href="/categories/write">随笔一记</a></li>
 	        
@@ -162,7 +164,7 @@
 		        
 					<li style="width: 16.666666666666668%"><a href="/categories/soft">实用软件</a></li>
 		        
-					<li style="width: 16.666666666666668%"><a href="/categories/pc">电脑常识</a></li>
+					<li style="width: 16.666666666666668%"><a href="/categories/pc">常识</a></li>
 		        
 					<li style="width: 16.666666666666668%"><a href="/categories/write">随笔一记</a></li>
 		        
@@ -199,7 +201,22 @@
     
     <div class="article-entry" itemprop="articleBody">
       
-        <h1 id="搭建步骤"><a href="#搭建步骤" class="headerlink" title="搭建步骤"></a>搭建步骤</h1>
+        <h1 id="搭建步骤"><a href="#搭建步骤" class="headerlink" title="搭建步骤"></a>搭建步骤</h1><h2 id="1-首先安装-node和npm-git-这些软件-以及注册github"><a href="#1-首先安装-node和npm-git-这些软件-以及注册github" class="headerlink" title="1.首先安装 node和npm git 这些软件 以及注册github"></a>1.首先安装 node和npm git 这些软件 以及注册github</h2><h2 id="2-安装hexo"><a href="#2-安装hexo" class="headerlink" title="2.安装hexo"></a>2.安装hexo</h2><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">npm i hexo-cli -g  安装Hexo</span><br><span class="line">hexo init blog   建立一个项目</span><br></pre></td></tr></table></figure>
+<h2 id="3-连接Github与本地"><a href="#3-连接Github与本地" class="headerlink" title="3.连接Github与本地"></a>3.连接Github与本地</h2><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br></pre></td><td class="code"><pre><span class="line">git config --global user.name &quot;godweiyang&quot;</span><br><span class="line">git config --global user.email &quot;792321264@qq.com&quot;</span><br><span class="line">用户名和邮箱根据你注册github的信息自行修改。</span><br><span class="line">然后生成密钥SSH key：</span><br><span class="line">ssh-keygen -t rsa -C &quot;792321264@qq.com&quot;</span><br><span class="line">打开github，在头像下面点击settings，再点击SSH and GPG keys，新建一个SSH，名字随便。</span><br><span class="line">cat ~/.ssh/id_rsa.pub</span><br><span class="line">将输出的内容复制到框中，点击确定保存。</span><br><span class="line">在终端输入ssh -T git@github.com，如果如下图所示，出现你的用户名，那就成功了</span><br><span class="line">打开博客根目录下的_config.yml文件，这是博客的配置文件，在这里你可以修改与博客相关的各种信息。</span><br><span class="line"></span><br><span class="line">修改最后一行的配置：</span><br><span class="line"></span><br><span class="line">deploy:</span><br><span class="line">  type: git</span><br><span class="line">  repository: git@github.com:skipso/skipso.github.io.git</span><br><span class="line">  branch: master</span><br><span class="line">repository修改为你自己的github项目地址。</span><br></pre></td></tr></table></figure>
+
+<h2 id="4-hexo命令"><a href="#4-hexo命令" class="headerlink" title="4.hexo命令"></a>4.hexo命令</h2><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">hexo generate 生成静态文件  简写 hexo g</span><br><span class="line">hexo server  运行hexo服务器  简写 hexo s</span><br><span class="line">hexo deploy  将Hexo上传到Github 简写 hexo d</span><br></pre></td></tr></table></figure>
+<h2 id="5-建立分类"><a href="#5-建立分类" class="headerlink" title="5.建立分类"></a>5.建立分类</h2><p>生成”分类”</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">hexo new page soft</span><br></pre></td></tr></table></figure>
+<p>建一个分类页面，并命名为soft。成功后会提示：INFO Created: ~&#x2F;hexo&#x2F;source&#x2F;soft&#x2F;index.md<br>根据上面的路径找到index.md这个文件，打开后默认内容如下：</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">title: categories</span><br><span class="line">date: 2018-10-25 20:11:37</span><br></pre></td></tr></table></figure>
+<p>注意这是分类列表页面  所有文章页面放到source&#x2F;_posts目录下 目录下可以为多级目录 所有页面的分类在于一个属性categories<br>例如</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">type: categories</span><br><span class="line">title: hexo安装教程</span><br><span class="line">categories: soft</span><br><span class="line">date: 2026-12-27 18:25:10</span><br></pre></td></tr></table></figure>
+<h2 id="6-遇到问题"><a href="#6-遇到问题" class="headerlink" title="6.遇到问题"></a>6.遇到问题</h2><p>hexo d命令报错 ERROR Deployer not found: git</p>
+<p>解决方案<br>这是因为没安装hexo-deployer-git插件，在站点目录下输入下面的插件安装就好了：</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">npm install hexo-deployer-git --save</span><br></pre></td></tr></table></figure>
+
+<p><img src="https://estaaa.github.io/img/blog/4.png" alt="示例图片"></p>
+
       
 
       
@@ -313,8 +330,8 @@
     </a>
   
   
-    <a href="/2026/12/27/article-title/" id="article-nav-older" class="article-nav-link-wrap">
-      <div class="article-nav-title">article title</div>
+    <a href="/2026/12/27/pc/markdown%E5%AE%9E%E7%94%A8%E6%95%99%E7%A8%8B/" id="article-nav-older" class="article-nav-link-wrap">
+      <div class="article-nav-title">markdown实用教程</div>
       <i class="icon-circle-right"></i>
     </a>
   
@@ -383,7 +400,7 @@
   <div class="outer">
     <div id="footer-info">
     	<div class="footer-left">
-    		&copy; 2026-12-27 18:12:46 HaiLun
+    		&copy; 2026-12-27 19:12:68 HaiLun
     	</div>
       	<div class="footer-right"> 欢迎来到我的Blog <a href="/" target="_blank"></a>
       	</div>
