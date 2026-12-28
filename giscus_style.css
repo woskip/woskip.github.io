@@ -6,18 +6,12 @@ main {
 main .color-border-primary.color-text-secondary.color-bg-overlay.gsc-reactions-popover.top.open.left {
     background: #fff;
 }
-main h4.gsc-reactions-count {
-    display: none;
-}
-main a.color-text-primary.underline {
+main a.color-text-primary.underline,main h4.gsc-comments-count {
     padding-left: 15px;
     text-decoration: none;
     color: #7B5D5F;
 }
 
-main em.color-text-secondary.text-sm {
-    display: none;
-}
-main .gsc-reactions {
+main em.color-text-secondary.text-sm,main .gsc-reactions,main h4.gsc-reactions-count {
     display: none;
 }
