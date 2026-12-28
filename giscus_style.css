@@ -3,3 +3,6 @@ main {
   --color-fg-muted: #666666;
   --color-accent-fg: #0969da;
 }
+main em.text-sm{
+  display: none;
+}
