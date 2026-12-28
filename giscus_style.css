@@ -3,3 +3,14 @@ main {
   --color-fg-muted: #666666;
   --color-accent-fg: #0969da;
 }
+main .color-border-primary.color-text-secondary.color-bg-overlay.gsc-reactions-popover.top.open.left {
+    background: #fff;
+}
+main h4.gsc-reactions-count {
+    display: none;
+}
+main a.color-text-primary.underline {
+    padding-left: 15px;
+    text-decoration: none;
+    color: #7B5D5F;
+}
