@@ -14,3 +14,10 @@ main a.color-text-primary.underline {
     text-decoration: none;
     color: #7B5D5F;
 }
+
+main em.color-text-secondary.text-sm {
+    display: none;
+}
+main .gsc-reactions {
+    display: none;
+}
